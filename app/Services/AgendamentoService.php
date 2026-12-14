@@ -16,6 +16,14 @@ class AgendamentoService
         $agendamento->codare = $alunoPos['codare'];
         $agendamento->nivpgm = $alunoPos['nivpgm'];
         $agendamento->numseqpgm = $alunoPos['numseqpgm'];
+
+        #Apagar as linhas abaixo, isso é para teste somente
+        $agendamento->titulo = 'teste';
+        $agendamento->title = 'teste';
+        $agendamento->area_programa = 123;
+        $agendamento->nivel = 'teste';
+        $agendamento->orientador = 'teste';
+        $agendamento->approval_status = 'teste';
         $agendamento->save();
 
         return $agendamento;
