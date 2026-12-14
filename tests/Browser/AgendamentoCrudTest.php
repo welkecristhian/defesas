@@ -17,7 +17,7 @@ class AgendamentoCrudTest extends DuskTestCase
             $browser->visit('/')
                 ->clickLink('Entrar')
                 ->waitForText('Usuário')
-                ->type('#loginUsuario', '1111')
+                ->type('#loginUsuario', '111111')
                 ->press('Login')
                 ->assertSee('Sair')
                 ->pause(1000)
